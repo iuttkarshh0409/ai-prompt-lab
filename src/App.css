@@ -1,0 +1,13 @@
+/* Resetting App.css as global styles are in index.css */
+.app-wrapper {
+  min-height: 100vh;
+  width: 100%;
+}
+
+main {
+  width: 100%;
+}
+
+.fade-in {
+  opacity: 0;
+}

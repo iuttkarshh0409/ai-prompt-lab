@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "framework": "vite",
+  "name": "ai-prompt-builder",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ],
+  "cleanUrls": true,
+  "trailingSlash": false
+}
